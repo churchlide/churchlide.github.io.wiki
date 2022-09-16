@@ -4,11 +4,9 @@ Na página principal é possível pesquisar por slides já criados anteriormente
 
 Para procurar os slides, na [página inicial](https://churchlide.github.io/), no canto esquerdo, clique sobre o campo de pesquisa escrito "Nome do Louvor" e digite o slide a ser pesquisado.
 
-![image](https://user-images.githubusercontent.com/17691875/190720576-fca5558e-e78f-497a-8372-30ae71862221.png)
-
 Ao digitar o texto a ser pesquisado, uma lista contendo todos os resultados possíveis será apresentado logo abaixo:
 
-![image](https://user-images.githubusercontent.com/17691875/190721229-4aea5381-fb12-4acb-9896-2f8e129a1024.png)
+![dashboard-search](https://user-images.githubusercontent.com/17691875/190724382-8e006d85-2a01-428a-8c13-8f38144f2eea.gif)
 
 Note que a lista é separada por várias coletâneas e contém uma pré-visualização em poucas letras do conteúdo do slide.
 
